@@ -1,0 +1,20 @@
+{"query": "What is the CKA exam?", "response": "cert-info", "context": "routing_test"}
+{"query": "Tell me about the CKAD certification", "response": "cert-info", "context": "routing_test"}
+{"query": "What topics are covered in CKS?", "response": "cert-info", "context": "routing_test"}
+{"query": "How many questions are in the CKA exam?", "response": "cert-info", "context": "routing_test"}
+{"query": "What is the passing score for CKAD?", "response": "cert-info", "context": "routing_test"}
+{"query": "How long is the CKS exam?", "response": "cert-info", "context": "routing_test"}
+{"query": "What are the prerequisites for CKA?", "response": "cert-info", "context": "routing_test"}
+{"query": "Is the CKA exam proctored online?", "response": "cert-info", "context": "routing_test"}
+{"query": "I want to create a study plan for CKA", "response": "study-plan-generator", "context": "routing_test"}
+{"query": "Generate a 12-week study schedule for CKAD", "response": "study-plan-generator", "context": "routing_test"}
+{"query": "I have 3 months to prepare for CKS, help me plan", "response": "study-plan-generator", "context": "routing_test"}
+{"query": "Make me a weekly study plan for CKA", "response": "study-plan-generator", "context": "routing_test"}
+{"query": "I can study 10 hours a week, give me a plan for CKAD", "response": "study-plan-generator", "context": "routing_test"}
+{"query": "I want to practice Kubernetes questions", "response": "practice-questions", "context": "routing_test"}
+{"query": "Give me a quiz on CKA topics", "response": "practice-questions", "context": "routing_test"}
+{"query": "Test my knowledge of CKAD", "response": "practice-questions", "context": "routing_test"}
+{"query": "Let me practice some CKS security questions", "response": "practice-questions", "context": "routing_test"}
+{"query": "I need MCQ practice for the Kubernetes exam", "response": "practice-questions", "context": "routing_test"}
+{"query": "Quiz me on Pods and Deployments", "response": "practice-questions", "context": "routing_test"}
+{"query": "Can I practice RBAC questions?", "response": "practice-questions", "context": "routing_test"}

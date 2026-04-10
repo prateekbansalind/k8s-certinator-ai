@@ -1,0 +1,70 @@
+# =============================================================================
+# K8s Certinator AI — .gitignore
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.sample
+
+# Logs
+*.log
+k8s_certinator_server.log
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/patches/
+.pnpm-store/
+
+# Evaluation results (generated at runtime)
+evaluations/results/
+
+# Workflow visualization
+workflow.svg
+workflow.dot
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# JetBrains
+.idea/
+*.iml
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Vidoeos
+k8s-certinator-ai.mp4
