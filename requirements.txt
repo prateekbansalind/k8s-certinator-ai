@@ -16,7 +16,7 @@ foundry-local-sdk
 
 # HTTP server wrapper
 azure-ai-agentserver-core==1.0.0b10
-azure-ai-agentserver-agentframework==1.0.0b10
+azure-ai-agentserver-agentframework==1.0.0b17
 agent-framework-ag-ui==1.0.0b260107
 
 # Azure Identity for DefaultAzureCredential
