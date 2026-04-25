@@ -27,7 +27,7 @@ requests>=2.31.0
 
 # Azure AI Projects SDK (Foundry agents v2)
 # Pinned to 2.0.0b3 — 2.0.0b4 removed PromptAgentDefinitionText which agent-framework-azure-ai depends on
-azure-ai-projects==2.0.0b3
+azure-ai-projects==2.0.1
 
 # Environment variable loading
 python-dotenv
